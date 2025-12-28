@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0b0f17;
+  color: #eaf0ff;
+}
+.wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 18px;
+}
+.top {
+  margin-bottom: 14px;
+}
+h1 {
+  margin: 0;
+  font-size: 28px;
+}
+.sub {
+  margin: 6px 0 0;
+  opacity: 0.75;
+}
+.card {
+  background: #121a2a;
+  border: 1px solid #1f2a44;
+  border-radius: 14px;
+  padding: 14px;
+  margin: 12px 0;
+}
+.row {
+  display: flex;
+  gap: 10px;
+}
+.row input {
+  flex: 1;
+  padding: 12px 12px;
+  border-radius: 10px;
+  border: 1px solid #273556;
+  background: #0b1222;
+  color: #eaf0ff;
+}
+.row button {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #273556;
+  background: #1b2d52;
+  color: #eaf0ff;
+  cursor: pointer;
+}
+.row button:hover {
+  filter: brightness(1.1);
+}
+.error {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #2b0f14;
+  border: 1px solid #5d1d27;
+}
+.hidden {
+  display: none;
+}
+.grid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.box {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #223055;
+  background: #0d1527;
+}
+.label {
+  opacity: 0.7;
+  font-size: 12px;
+}
+.value {
+  font-size: 18px;
+  margin-top: 6px;
+  word-break: break-word;
+}
+.extras {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 14px;
+}
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.list a {
+  color: #a9c6ff;
+  text-decoration: none;
+}
+.list a:hover {
+  text-decoration: underline;
+}
+.currency .row2 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.currency input,
+.currency select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #273556;
+  background: #0b1222;
+  color: #eaf0ff;
+}
+.currency button {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #273556;
+  background: #1b2d52;
+  color: #eaf0ff;
+  cursor: pointer;
+}
+.result {
+  margin-top: 10px;
+  font-size: 16px;
+}
+.hint {
+  margin-top: 6px;
+  opacity: 0.75;
+  font-size: 12px;
+}
+.foot {
+  opacity: 0.6;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+@media (max-width: 820px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .extras {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 520px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .row {
+    flex-direction: column;
+  }
+}

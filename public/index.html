@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather & Location</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <h1>Weather</h1>
+        <p class="sub">Server-side OpenWeather + News + Currency</p>
+      </header>
+
+      <section class="card">
+        <form id="form" class="row">
+          <input
+            id="city"
+            placeholder="Enter city (e.g. Astana)"
+            autocomplete="off"
+          />
+          <button type="submit">Get</button>
+        </form>
+
+        <div id="error" class="error hidden"></div>
+
+        <div id="weather" class="grid hidden">
+          <div class="box">
+            <div class="label">Temperature</div>
+            <div class="value" id="temp"></div>
+          </div>
+          <div class="box">
+            <div class="label">Feels like</div>
+            <div class="value" id="feels"></div>
+          </div>
+          <div class="box">
+            <div class="label">Description</div>
+            <div class="value" id="desc"></div>
+          </div>
+          <div class="box">
+            <div class="label">Coordinates</div>
+            <div class="value" id="coords"></div>
+          </div>
+          <div class="box">
+            <div class="label">Wind speed</div>
+            <div class="value" id="wind"></div>
+          </div>
+          <div class="box">
+            <div class="label">Country code</div>
+            <div class="value" id="country"></div>
+          </div>
+          <div class="box">
+            <div class="label">Rain (last 3h)</div>
+            <div class="value" id="rain"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card hidden" id="extras">
+        <div class="extras">
+          <div>
+            <h2>News</h2>
+            <ul id="news" class="list"></ul>
+          </div>
+
+          <div>
+            <h2>Currency</h2>
+            <div class="currency">
+              <div class="row2">
+                <input
+                  id="amount"
+                  type="number"
+                  min="0"
+                  step="0.01"
+                  value="1"
+                />
+                <select id="to">
+                  <option>USD</option>
+                  <option>EUR</option>
+                  <option>KZT</option>
+                  <option>RUB</option>
+                  <option>TRY</option>
+                  <option>GBP</option>
+                </select>
+                <button id="convert" type="button">Convert</button>
+              </div>
+              <div class="result" id="convResult"></div>
+              <div class="hint" id="convHint"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <span>Open the Network tab to see requests</span>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
